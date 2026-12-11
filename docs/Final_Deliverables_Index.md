@@ -26,7 +26,7 @@ This index combines existing repository documents with the new final-deliverable
 | Project Source Code | [backend](../backend), [frontend](../frontend) | Existing |
 | Build & Deployment Instructions | [README](../README.md), [Build & Deployment](Build_Deployment_Instructions.md) | Existing + supplement |
 | Project Release Notes | [Release Notes](../RELEASE_NOTES.md) | Added for source version 0.2.0 |
-| Demo recording script & walkthrough | [Demo Script](demo/Demo_Script.md) | Added: timed click-by-click narration for the recorded demo |
+| Demo recording script & walkthrough | [Demo Script](demo/Demo_Script.md) | Two-presenter, timed click-by-click narration for the recorded demo |
 | Application screenshots | [screenshots/](screenshots) | Captured from the running app (Chrome, 1440 px plus layout widths) |
 
 Existing supporting artifacts: [Business Plan](Business_Plan_PitPulse_AI.pptx), [Prototype v1](PitPulse_AI_Prototype_GUI_v1.html).
