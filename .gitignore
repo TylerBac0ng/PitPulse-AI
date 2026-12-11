@@ -13,3 +13,7 @@ frontend/dist/
 .DS_Store
 .env
 *.log
+
+# QA evidence: keep logs, drop test caches
+!docs/qa/evidence/*.log
+docs/qa/evidence/test-cache/

@@ -22,6 +22,16 @@ The implementation follows the project artifacts from the design phase:
 | Software Architecture Specification | `docs/Software_Architecture_Specification.docx` |
 | Software Architecture Diagram | `docs/Software_Architecture_Diagram.png` |
 | Prototype v1 (GUI / Presentation Layer) | `docs/PitPulse_AI_Prototype_GUI_v1.html` |
+| **Final deliverables index (start here)** | [`docs/Final_Deliverables_Index.md`](docs/Final_Deliverables_Index.md) |
+| Project Charter | `docs/Project_Charter.md` |
+| Domain Object Model | `docs/Domain_Object_Model.md` |
+| Technical Design Diagrams (context, deployment, component, class, sequence) | `docs/Technical_Design_Diagrams.md` |
+| Test Case Specification (strategy, plan, traceability, cases) | `docs/Test_Case_Specification.md` |
+| Test Results Summary | `docs/Test_Results_Summary.md` |
+| Build & Deployment Instructions | `docs/Build_Deployment_Instructions.md` |
+| Release Notes | `RELEASE_NOTES.md` |
+| Demo recording script & walkthrough | [`docs/demo/Demo_Script.md`](docs/demo/Demo_Script.md) |
+| Screenshots | `docs/screenshots/` |
 
 The architecture diagram, the use case / activity diagram and the two figures inside the Architecture Specification
 were redrawn for this release so they are legible and consistent with the SRS and Use Case Specification

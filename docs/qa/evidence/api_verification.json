@@ -1,0 +1,516 @@
+{
+  "demo_key": "demo-1-R",
+  "N05": {
+    "status": 200,
+    "hashes": [
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc",
+      "8ec36b5d54cc"
+    ],
+    "identical": true,
+    "deltas": [
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72,
+      -0.72
+    ],
+    "result_keys": [
+      "label",
+      "model_version",
+      "driver",
+      "strategy_type",
+      "total_laps",
+      "actual",
+      "alternative",
+      "delta_s",
+      "faster",
+      "breakdown",
+      "cumulative_delta",
+      "tyre_risk",
+      "warnings",
+      "explanation",
+      "model",
+      "session"
+    ]
+  },
+  "F09_actual_plan": {
+    "status": 200,
+    "body": {
+      "label": "Estimate \u2014 not a guaranteed race prediction",
+      "model_version": "pitpulse-strategy-mvp-1.0",
+      "driver": "MOR",
+      "strategy_type": "baseline",
+      "total_laps": 52,
+      "actual": {
+        "pit_laps": [
+          17,
+          39
+        ],
+        "compounds": [
+          "SOFT",
+          "MEDIUM",
+          "HARD"
+        ],
+        "stints": [
+          {
+            "stint": 1,
+            "compound": "SOFT",
+            "start_lap": 1,
+            "end_lap": 17,
+            "length": 17,
+            "modelled_time_s": 1620.118,
+            "over_life_laps": 0,
+            "life_laps": 20
+          },
+          {
+            "stint": 2,
+            "compound": "MEDIUM",
+            "start_lap": 18,
+            "end_lap": 39,
+            "length": 22,
+            "modelled_time_s": 2078.276,
+            "over_life_laps": 0,
+            "life_laps": 30
+          },
+          {
+            "stint": 3,
+            "compound": "HARD",
+            "start_lap": 40,
+            "end_lap": 52,
+            "length": 13,
+            "modelled_time_s": 1208.488,
+            "over_life_laps": 0,
+            "life_laps": 40
+          }
+        ],
+        "modelled_time_s": 4906.882,
+        "race_time_s": 4910.501
+      },
+      "alternative": {
+        "pit_laps": [
+          17,
+          39
+        ],
+        "compounds": [
+          "SOFT",
+          "MEDIUM",
+          "HARD"
+        ],
+        "stints": [
+          {
+            "stint": 1,
+            "compound": "SOFT",
+            "start_lap": 1,
+            "end_lap": 17,
+            "length": 17,
+            "modelled_time_s": 1620.118,
+            "over_life_laps": 0,
+            "life_laps": 20
+          },
+          {
+            "stint": 2,
+            "compound": "MEDIUM",
+            "start_lap": 18,
+            "end_lap": 39,
+            "length": 22,
+            "modelled_time_s": 2078.276,
+            "over_life_laps": 0,
+            "life_laps": 30
+          },
+          {
+            "stint": 3,
+            "compound": "HARD",
+            "start_lap": 40,
+            "end_lap": 52,
+            "length": 13,
+            "modelled_time_s": 1208.488,
+            "over_life_laps": 0,
+            "life_laps": 40
+          }
+        ],
+        "modelled_time_s": 4906.882,
+        "estimated_race_time_s": 4910.501
+      },
+      "delta_s": 0.0,
+      "faster": false,
+      "breakdown": {
+        "pit_stops_s": 0.0,
+        "tyre_and_pace_s": 0.0
+      },
+      "cumulative_delta": [
+        {
+          "lap": 1,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 2,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 3,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 4,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 5,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 6,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 7,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 8,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 9,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 10,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 11,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 12,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 13,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 14,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 15,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 16,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 17,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 18,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 19,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 20,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 21,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 22,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 23,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 24,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 25,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 26,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 27,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 28,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 29,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 30,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 31,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 32,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 33,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 34,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 35,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 36,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 37,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 38,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 39,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 40,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 41,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 42,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 43,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 44,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 45,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 46,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 47,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 48,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 49,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 50,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 51,
+          "delta_s": 0.0
+        },
+        {
+          "lap": 52,
+          "delta_s": 0.0
+        }
+      ],
+      "tyre_risk": "Low",
+      "warnings": [],
+      "explanation": "Keeping the first stop on lap 17. Net estimate: 0.0s slower than the modelled actual strategy (tyre/pace effect +0.0s, pit-stop effect +0.0s). The difference is within the model's noise, so treat the two strategies as roughly equal.",
+      "model": {
+        "pit_loss_s": 22.93,
+        "pit_loss_source": "driver",
+        "compounds": {
+          "SOFT": {
+            "compound": "SOFT",
+            "base_s": 93.4608,
+            "deg_s_per_lap": 0.0219,
+            "curve_s_per_lap2": 0.00547,
+            "life_laps": 20,
+            "source": "driver"
+          },
+          "MEDIUM": {
+            "compound": "MEDIUM",
+            "base_s": 93.8468,
+            "deg_s_per_lap": 0.047,
+            "curve_s_per_lap2": 0.0,
+            "life_laps": 30,
+            "source": "driver"
+          },
+          "HARD": {
+            "compound": "HARD",
+            "base_s": 94.2311,
+            "deg_s_per_lap": 0.0435,
+            "curve_s_per_lap2": 0.0,
+            "life_laps": 40,
+            "source": "driver"
+          }
+        },
+        "assumptions": [
+          "Fuel effect: lap times improve by 0.035s per lap as fuel burns off.",
+          "Every stint starts on new tyres (tyre age 1).",
+          "Tyre cliff: +0.04s \u00d7 (laps beyond recommended life)\u00b2 per lap.",
+          "Degradation is a straight line per compound, plus an accelerating-wear term only where the lap data clearly shows one.",
+          "Traffic, track position, safety cars and tyre warm-up are not modelled."
+        ]
+      },
+      "session": {
+        "key": "demo-1-R",
+        "season": "demo",
+        "round": 1,
+        "event_name": "PitPulse Demo Grand Prix",
+        "session": "R",
+        "session_name": "Race",
+        "circuit": "Harbor Park Circuit (fictional)",
+        "date": "2026-01-01",
+        "total_laps": 52,
+        "source": "demo",
+        "source_label": "Seeded demo data (fictional)",
+        "is_demo": true,
+        "availability": {
+          "lap_times": true,
+          "sectors": true,
+          "compounds": true,
+          "telemetry": true,
+          "positions": true
+        },
+        "notes": [
+          "Fictional demo session generated by scripts/generate_seed.py \u2014 not a real Formula 1 race."
+        ]
+      }
+    }
+  },
+  "errors": {
+    "E01 round 0": {
+      "status": 422,
+      "message": "Invalid value for 'round': Input should be greater than or equal to 1",
+      "keys": [
+        "error"
+      ]
+    },
+    "E02 missing driver A": {
+      "status": 422,
+      "message": "Invalid value for 'driver_a': Field required",
+      "keys": [
+        "error"
+      ]
+    },
+    "E03 unknown driver XYZ": {
+      "status": 422,
+      "message": "Driver 'XYZ' did not take part in PitPulse Demo Grand Prix Race.",
+      "keys": [
+        "error"
+      ]
+    },
+    "E04 duplicate drivers": {
+      "status": 422,
+      "message": "Driver A and Driver B are the same driver.",
+      "keys": [
+        "error"
+      ]
+    },
+    "E05 demo qualifying": {
+      "status": 404,
+      "message": "The demo dataset only includes the Race session.",
+      "keys": [
+        "error"
+      ]
+    },
+    "E06 limited-data telemetry": {
+      "status": 200,
+      "message": "{\"telemetry_available\": false}",
+      "keys": [
+        "session",
+        "selection",
+        "notes",
+        "telemetry_available",
+        "unavailable",
+        "metrics",
+        "insight"
+      ]
+    },
+    "E07 invalid lap": {
+      "status": 422,
+      "message": "DUA did not complete lap 50 (completed 44 laps).",
+      "keys": [
+        "error"
+      ]
+    },
+    "E08 pits reversed": {
+      "status": 422,
+      "message": "Pit Stop 2 must occur after Pit Stop 1.",
+      "keys": [
+        "error"
+      ]
+    },
+    "E09 pits too close": {
+      "status": 422,
+      "message": "Stints must be at least 3 laps long (Pit Stop 1 \u2192 2).",
+      "keys": [
+        "error"
+      ]
+    },
+    "E10 unloaded session": {
+      "status": 404,
+      "message": "This session has not been loaded yet (or the server was restarted).",
+      "keys": [
+        "error"
+      ]
+    }
+  },
+  "real_2023_bahrain": {
+    "status": 200,
+    "seconds": 0.26,
+    "source": "demo",
+    "fallback": {
+      "requested": "2023 round 1 \u00b7 Race",
+      "reason": "The historical timing service did not respond."
+    }
+  }
+}

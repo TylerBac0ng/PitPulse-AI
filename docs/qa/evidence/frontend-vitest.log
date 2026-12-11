@@ -1,0 +1,5 @@
+
+> pitpulse-ai-frontend@0.2.0 test
+> vitest run --reporter=json --outputFile=/home/claude/pitpulse-ai/docs/qa/evidence/frontend-vitest.json
+
+JSON report written to /home/claude/pitpulse-ai/docs/qa/evidence/frontend-vitest.json
